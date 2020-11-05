@@ -71,4 +71,5 @@ Things like loot, experience gained, and implings has changed since 2009, so I t
 ### Dragon Implings
 * **Release**: 11 June 2007 
 * **Hunter Level** : 83
+* **Exp**: 65 ( puro puro ) 300 ( anywhere else )
 * **Loot**: 2-3 amulets of glory, 121-250 Baby dragon bones ,Death tiara ,Death talisman ,2-3 Dragonstone amulets ,110-350 Dragon darts or Dragon dart tips ,111-500 Dragon arrows or Dragon arrowtips ,11-36 Dragon bolt tips ,68-188 Dragon bones ,Dragon longsword ,3 Dragon Dagger(p++) ,3 Dragonstones ,Magic seed ,Mystic robes pieces (blue) ,6 Snapdragon seeds,15 Summer pie,3-38 Dragonstone bolts 
