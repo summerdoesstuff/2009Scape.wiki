@@ -40,10 +40,7 @@ Things like loot, experience gained, and implings has changed since 2009, so I t
 * **Release date: 11 June 2007**
 * **Hunter Level : 50**
 * **Exp: 30 xp ( puro puro ) 32 ( anywhere else )**
-* **Loot:** Gold ore, 5 noted gold bars, 10 noted addy ore, random amounts of air runes, 20-35 noted pure essence, curry leaf, unicorn horn, mithril pickaxe, cut diamond, blue dragonhide chaps, Adamant Kiteshield, red spiky vambs, 2 noted Slayer's respite, wild pie, 4 noted oak planks, 3 watermelon seeds, candle lantern, rune dagger, snape grass, battle staff**Release date: 11 June 2007**
-**Hunter Level : 50**
-**Exp: 30 xp ( puro puro ) 32 ( anywhere else )**
-**Loot
+* **Loot:** Gold ore, 5 noted gold bars, 10 noted addy ore, random amounts of air runes, 20-35 noted pure essence, curry leaf, unicorn horn, mithril pickaxe, cut diamond, blue dragonhide chaps, Adamant Kiteshield, red spiky vambs, 2 noted Slayer's respite, wild pie, 4 noted oak planks, 3 watermelon seeds, candle lantern, rune dagger, snape grass, battle staff
 
 ### Nature Implings
 * **Release Date** : 11 June 2007
